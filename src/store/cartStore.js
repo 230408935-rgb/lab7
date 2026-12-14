@@ -1,3 +1,5 @@
+import React from "react";
+
 import { create } from "zustand";
 
 const STORAGE_KEY = "assignment7-cart";

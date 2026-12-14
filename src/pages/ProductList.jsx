@@ -1,3 +1,5 @@
+import React from "react";
+
 import { useCallback, useMemo } from "react";
 import { useSearchParams } from "react-router-dom";
 import { fetchProducts } from "../api/productsApi.js";
